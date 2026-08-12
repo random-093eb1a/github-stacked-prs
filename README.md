@@ -1,2 +1,1 @@
-# github-stacked-prs
-# github-stacked-prs
+# Github stacked PRs
